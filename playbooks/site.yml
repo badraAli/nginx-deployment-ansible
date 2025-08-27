@@ -1,0 +1,5 @@
+- name: Déployer Nginx sur les serveurs EC2
+  hosts: webservers
+  become: yes
+  roles:
+    - nginx 
